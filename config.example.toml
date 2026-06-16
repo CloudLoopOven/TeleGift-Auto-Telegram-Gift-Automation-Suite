@@ -1,0 +1,16 @@
+[session]
+strings = ["SESSION_STRING_HERE"]
+
+[filters]
+max_price   = 500
+min_price   = 5
+categories  = ["limited", "premium"]
+
+[limits]
+max_per_type = 3
+daily_budget = 2000
+
+[notify]
+tg_bot_token = ""
+tg_chat_id   = ""
+discord_hook = ""
